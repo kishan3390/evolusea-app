@@ -1,0 +1,19 @@
+{
+  "@@locale": "th",
+  "home_appbar_view_all_quotes_button": "ดูทั้งหมด",
+  "home_appbar_share_quote_button": "แชร์คำคม",
+  "home_quote_fallback_one": "ความรู้สึกมาแล้วก็ไป - แต่คุณค่าของคุณคงอยู่",
+  "home_quote_fallback_two": "ระบุความรู้สึกนั้น แล้วปล่อยให้มันผ่านไปเหมือนคลื่น",
+  "home_quote_fallback_three": "ดูแลตัวเอง - คนอื่นจะได้รับจังหวะเอง",
+  "home_quote_fallback_four": "ไม่มีอะไรเร่งด่วนเกี่ยวกับการเป็นมนุษย์",
+  "home_quote_fallback_five": "ตัวตนของคุณในวันนี้ก็เพียงพอแล้วสำหรับก้าวในวันนี้",
+  "home_failed_to_share_snackbar": "ไม่สามารถแชร์คำคมได้ โปรดลองอีกครั้งในภายหลัง",
+  "home_notes_widget_header": "วันนี้เป็นอย่างไรบ้าง",
+  "home_notes_widget_empty_header": "แจ้งให้เราทราบว่าคุณกำลังคิดอะไรอยู่",
+  "home_notes_widget_empty_body": "คุณยังไม่ได้แชร์สิ่งที่อยู่ในใจวันนี้ เขียนบันทึกประจำวันฉบับใหม่เพื่อสนับสนุนการเดินทางสู่ตัวคุณที่ดีขึ้น",
+  "home_paths_widget_header": "เส้นทางวันนี้",
+  "home_paths_widget_empty_header": "ไม่มีเส้นทางสำหรับวันนี้",
+  "home_paths_widget_empty_body": "วันนี้คุณไม่มีกิจกรรมที่วางแผนไว้ เลือกเส้นทางที่ตรงกับคุณและให้มันกลายเป็นส่วนหนึ่งของการเดินทางของบอร์ดของคุณ",
+  "home_wisdom_stories_widget_header": "ค้นพบเรื่องราวภูมิปัญญา",
+  "home_wisdom_stories_widget_view_all_button": "ดูเรื่องราวทั้งหมด"
+}

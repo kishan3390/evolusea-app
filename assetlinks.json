@@ -1,0 +1,31 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.evolusea.dev",
+    "sha256_cert_fingerprints":
+    ["9A:EA:84:01:03:9A:CB:9D:CD:9D:33:8B:BA:D0:75:F9:9B:63:B1:9C:FE:4A:08:21:2E:A7:63:D4:B5:CC:76:AE"]
+  }
+},
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.evolusea.staging",
+      "sha256_cert_fingerprints":
+      ["9A:EA:84:01:03:9A:CB:9D:CD:9D:33:8B:BA:D0:75:F9:9B:63:B1:9C:FE:4A:08:21:2E:A7:63:D4:B5:CC:76:AE"]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.evolusea",
+      "sha256_cert_fingerprints": [
+        "9A:EA:84:01:03:9A:CB:9D:CD:9D:33:8B:BA:D0:75:F9:9B:63:B1:9C:FE:4A:08:21:2E:A7:63:D4:B5:CC:76:AE"
+      ]
+    }
+  }
+]

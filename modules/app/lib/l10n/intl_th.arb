@@ -1,0 +1,21 @@
+{
+  "@@locale": "th",
+  "generic_error_page_message": "เกิดข้อผิดพลาดบางอย่าง...",
+  "generic_error_page_internet_connection_message": "ไม่มีการเชื่อมต่ออินเทอร์เน็ต",
+  "generic_error_page_internet_connection_subtitle": "กรุณาตรวจสอบเครือข่ายของคุณแล้วลองอีกครั้ง",
+  "generic_error_page_refresh_button_label": "ลองอีกครั้ง",
+  "generic_error_page_contact_prompt": "ไม่สามารถแก้ไขปัญหาได้ใช่ไหม?",
+  "generic_error_page_contact_button_label": "ติดต่อเรา",
+  "generic_error_page_log_out_button_label": "ออกจากระบบ",
+  "generic_error_page_log_out_dialog_title": "ออกจากระบบ",
+  "generic_error_page_log_out_dialog_message": "คุณแน่ใจหรือไม่ว่าต้องการออกจากระบบจากบัญชีปัจจุบันของคุณ?",
+  "generic_error_page_log_out_dialog_cancel_button_label": "ยกเลิก",
+  "generic_error_page_log_out_dialog_confirm_button_label": "ใช่ ออกจากระบบ",
+  "bottom_navigation_bar_home_label": "บ้าน",
+  "bottom_navigation_bar_journal_label": "สมุดบันทึก",
+  "bottom_navigation_bar_account_label": "บัญชี",
+  "journal_page_notes_tab_label": "บันทึก",
+  "journal_page_paths_tab_label": "เส้นทาง",
+  "journal_page_title": "บันทึก",
+  "bottom_navigation_bar_boards_label": "กระดาน"
+}

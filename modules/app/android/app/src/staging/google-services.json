@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "648739768266",
+    "project_id": "evolusea-staging",
+    "storage_bucket": "evolusea-staging.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:648739768266:android:05884d650b1f23eaf4b133",
+        "android_client_info": {
+          "package_name": "com.evolusea.staging"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "648739768266-6fk1agoldga4n0qip43eidv0smbgn55l.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.evolusea.staging",
+            "certificate_hash": "c32d065c79f07cd68f43be7e205b8d9d53ad0b2f"
+          }
+        },
+        {
+          "client_id": "648739768266-l5j2rlbpq87mmk2i5599smlv1i3001ud.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWJRp9u5rW-AlTb46OvRYI_5xws5eHfD0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "648739768266-l5j2rlbpq87mmk2i5599smlv1i3001ud.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "648739768266-bsi2dn7jcnlco5iqov0k1u8a8204e593.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.evolusea.staging"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,44 @@
+name: flutter_starter
+
+packages:
+  - modules/**
+
+command:
+  bootstrap:
+    hooks:
+      post: |
+        rm .idea/runConfigurations/melos_*
+
+scripts:
+  analyze:
+    run: melos exec -- "flutter analyze"
+    description: Run 'flutter analyze' in all packages
+
+  test:
+    run: melos exec --dir-exists=test -- "flutter test"
+    description: Run tests in all packages
+
+  test-report:
+    run: melos exec --dir-exists=test -- "flutter test --machine --file-reporter json:flutter_test_results.json"
+    description: Run tests in all packages with test report
+
+  coverage:
+    run: melos exec --dir-exists=test -- "flutter test --coverage"
+    description: Generate test coverage in all packages
+
+  get:
+    run: melos exec -- "flutter pub get"
+    description: Run 'flutter pub get' in all packages
+
+  gen:
+    run: melos exec --depends-on=build_runner -- "flutter pub run build_runner build --delete-conflicting-outputs"
+    description: Run 'flutter pub run build_runner build --delete-conflicting-outputs' in all packages
+
+  clean:
+    run: melos exec -- "flutter clean"
+    description: Run 'flutter clean' in all packages
+ignore:
+  - "**/*.g.dart"
+  - "**/*.mocks.dart"
+  - "**/*.config.dart"
+  - "**/*.gen.dart"

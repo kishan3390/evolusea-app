@@ -1,0 +1,49 @@
+name: d_vision_boards
+description: Add module description here.
+publish_to: none
+
+version: 0.0.1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: 3.35.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  injectable: 2.5.0
+  dio: 5.9.0
+  retrofit: 4.4.2
+  json_annotation: ^4.9.0
+  equatable: 2.0.7
+
+  # modules
+  core:
+    path: ../core
+  d_notes:
+    path: ../d_notes
+  d_paths:
+    path: ../d_paths
+  d_wisdom_stories:
+    path: ../d_wisdom_stories
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  injectable_generator: 2.7.0
+  build_runner: 2.4.15
+  retrofit_generator: 9.2.0
+  json_serializable: 6.9.5
+
+flutter_intl:
+  enabled: true
+  class_name: DVisionBoardsStrings
+  main_locale: en
+
+flutter:
+  uses-material-design: true
+  module:
+    androidX: true
+    androidPackage: pl.droidsonroids.evolusea.d_vision_boards
+    iosBundleIdentifier: pl.droidsonroids.evolusea.d_vision_boards
+

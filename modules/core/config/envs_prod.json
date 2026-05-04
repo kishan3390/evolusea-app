@@ -1,0 +1,9 @@
+{
+  "ENVIRONMENT": "production",
+  "BASE_API_URL": "https://evolusea-backend-production-api.evolusea.com",
+  "ALLOWED_DOMAINS": "https://evolusea.com/",
+  "FEATURE_FLAGS": "{\"socialSignIn\": true}",
+  "PURCHASES_ANDROID_API_KEY": "goog_TALatblMPNaFeqoASnSypXLHILc",
+  "PURCHASES_IOS_API_KEY": "appl_jTImVYlHCMDYeREEnvQypMLubLj",
+  "PURCHASES_TEST_STORE_API_KEY": "test_htMIxjGaFpLEHHaOPHzvfzjQXDC"
+}

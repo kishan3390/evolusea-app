@@ -1,0 +1,153 @@
+# yaml-language-server: $schema=https://codemagic.io/codemagic-schema.json
+definitions:
+  machine_config: &machine_config
+    instance_type: mac_mini_m4
+    max_build_duration: 60
+    cache:
+      cache_paths:
+        - ~/.pub-cache
+        - ~/.gradle/caches
+        - ~/Library/Caches/CocoaPods
+  scripts:
+    - &setup_project
+      name: "Setup project"
+      script: |
+        dart pub global activate melos
+        melos bootstrap
+    - &setup_ios_code_signing
+      name: "Setup iOS code signing"
+      working_directory: modules/app/ios
+      script: |
+        keychain initialize
+        app-store-connect fetch-signing-files $IOS_BUNDLE_ID --type $IOS_DISTRIBUTION_TYPE --create
+        keychain add-certificates
+        xcode-project use-profiles
+
+workflows:
+  pull-request:
+    name: "Pull Request"
+    <<: *machine_config
+    triggering:
+      events:
+        - pull_request
+      cancel_previous_builds: true
+    scripts:
+      - *setup_project
+      - name: "Run code analysis"
+        script: melos analyze
+      - name: "Run tests"
+        script: melos test-report
+        test_report: "**/flutter_test_results.json"
+      - name: "Build Android app"
+        working_directory: modules/app
+        script: |
+          flutter build apk --debug \
+          --flavor=dev \
+          --dart-define-from-file=../core/config/envs_dev.json
+      - name: "Build iOS app"
+        working_directory: modules/app
+        script: |
+          flutter build ios --debug \
+          --flavor=dev \
+          --dart-define-from-file=../core/config/envs_dev.json \
+          --no-codesign
+
+  main:
+    name: "Main"
+    <<: *machine_config
+    triggering:
+      events:
+        - push
+      branch_patterns:
+        - pattern: main
+      cancel_previous_builds: false
+    environment:
+      groups:
+        - code_signing
+      android_signing:
+        - "Evolusea Flutter"
+      vars:
+        IOS_BUNDLE_ID: com.evolusea.staging
+        IOS_DISTRIBUTION_TYPE: IOS_APP_ADHOC
+    integrations:
+      app_store_connect: "Evolusea"
+    scripts:
+      - *setup_project
+      - name: "Build Android app"
+        working_directory: modules/app
+        script: |
+          flutter build apk --release \
+          --flavor=staging \
+          --build-number=$BUILD_NUMBER \
+          --dart-define-from-file=../core/config/envs_staging.json \
+          --obfuscate \
+          --split-debug-info=build/debug-info
+      - *setup_ios_code_signing
+      - name: "Build iOS app"
+        working_directory: modules/app
+        script: |
+          flutter build ipa --release \
+          --flavor=staging \
+          --build-number=$BUILD_NUMBER \
+          --dart-define-from-file=../core/config/envs_staging.json \
+          --export-options-plist=/Users/builder/export_options.plist \
+          --obfuscate \
+          --split-debug-info=build/debug-info
+    artifacts:
+      - modules/app/build/app/outputs/apk/**/*.apk
+      - modules/app/build/ios/ipa/*.ipa
+      - modules/app/build/debug-info/*.symbols
+
+  release:
+    name: "Release"
+    <<: *machine_config
+    triggering:
+      events:
+        - push
+      branch_patterns:
+        - pattern: release/*
+      cancel_previous_builds: false
+    environment:
+      groups:
+        - code_signing
+        - google_play
+      android_signing:
+        - "Evolusea Flutter"
+      vars:
+        IOS_BUNDLE_ID: com.evolusea
+        IOS_DISTRIBUTION_TYPE: IOS_APP_STORE
+    integrations:
+      app_store_connect: "Evolusea"
+    scripts:
+      - *setup_project
+      - name: "Build Android app"
+        working_directory: modules/app
+        script: |
+          flutter build appbundle --release \
+          --flavor=production \
+          --build-number=$(($BUILD_NUMBER + 343)) \
+          --dart-define-from-file=../core/config/envs_prod.json \
+          --obfuscate \
+          --split-debug-info=build/debug-info
+      - *setup_ios_code_signing
+      - name: "Build iOS app"
+        working_directory: modules/app
+        script: |
+          flutter build ipa --release \
+          --flavor=production \
+          --build-number=$(($BUILD_NUMBER + 343)) \
+          --dart-define-from-file=../core/config/envs_prod.json \
+          --export-options-plist=/Users/builder/export_options.plist \
+          --obfuscate \
+          --split-debug-info=build/debug-info
+    artifacts:
+      - modules/app/build/app/outputs/**/*.aab
+      - modules/app/build/ios/ipa/*.ipa
+      - modules/app/build/debug-info/*.symbols
+    publishing:
+      google_play:
+        credentials: $GOOGLE_PLAY_SERVICE_ACCOUNT
+        track: alpha
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true

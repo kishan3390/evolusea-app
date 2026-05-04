@@ -1,0 +1,8 @@
+{
+  "@@locale": "en",
+  "force_update_page_title": "Update required",
+  "force_update_page_description": "This update keeps your data safe and the app running smoothly.",
+  "force_update_page_button": "Update now",
+  "maintenance_mode_page_title": "Maintenance in Progress",
+  "maintenance_mode_page_description": "We’re working on improving the app to give you the best experience. We’ll be back shortly!"
+}

@@ -1,0 +1,8 @@
+{
+  "@@locale": "th",
+  "force_update_page_title": "ต้องอัปเดต",
+  "force_update_page_description": "การอัปเดตนี้ช่วยให้ข้อมูลของคุณปลอดภัยและแอปทำงานได้อย่างราบรื่น",
+  "force_update_page_button": "อัปเดตเดี๋ยวนี้",
+  "maintenance_mode_page_title": "กำลังดำเนินการบำรุงรักษา",
+  "maintenance_mode_page_description": "เรากำลังดำเนินการปรับปรุงแอปเพื่อให้คุณได้รับประสบการณ์ที่ดีที่สุด เราจะกลับมาให้บริการในไม่ช้านี้!"
+}

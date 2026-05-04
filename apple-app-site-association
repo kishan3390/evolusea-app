@@ -1,0 +1,19 @@
+{
+    "applinks": {
+        "apps": [],
+        "details": [
+            {
+                "appIDs": [
+                    "27FAFL2WP5.com.evolusea",
+                    "27FAFL2WP5.com.evolusea.dev",
+                    "27FAFL2WP5.com.evolusea.staging"
+                ],
+                "components": [
+                    {
+                        "/": "*"
+                    }
+                ]
+            }
+        ]
+    }
+}

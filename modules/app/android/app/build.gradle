@@ -1,0 +1,110 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    id "dev.flutter.flutter-gradle-plugin"
+    id "com.google.gms.google-services"
+    id "com.google.firebase.crashlytics"
+}
+
+def localProperties = new Properties()
+def localPropertiesFile = rootProject.file('local.properties')
+if (localPropertiesFile.exists()) {
+    localPropertiesFile.withReader('UTF-8') { reader ->
+        localProperties.load(reader)
+    }
+}
+
+def flutterVersionCode = localProperties.getProperty('flutter.versionCode')
+if (flutterVersionCode == null) {
+    flutterVersionCode = '1'
+}
+
+def flutterVersionName = localProperties.getProperty('flutter.versionName')
+if (flutterVersionName == null) {
+    flutterVersionName = '1.0'
+}
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('key.properties')
+if (keystorePropertiesFile.exists()) {
+    keystoreProperties.load(new FileInputStream(keystorePropertiesFile))
+}
+
+android {
+    compileSdk 36
+    namespace 'pl.droidsonroids.dor.starter.flutter'
+
+    kotlin {
+        jvmToolchain(21)
+    }
+
+    compileOptions {
+        coreLibraryDesugaringEnabled true
+    }
+
+    sourceSets {
+        main.java.srcDirs += 'src/main/kotlin'
+    }
+
+    defaultConfig {
+        applicationId "com.evolusea"
+        minSdkVersion 31
+        targetSdkVersion 35
+        versionCode flutterVersionCode.toInteger()
+        versionName flutterVersionName
+        resourceConfigurations.addAll(['en', 'th', 'id'])
+    }
+
+    signingConfigs {
+        release {
+            if (System.getenv("CM_KEYSTORE_PATH")) {
+                storeFile file(System.getenv("CM_KEYSTORE_PATH"))
+                storePassword System.getenv("CM_KEYSTORE_PASSWORD")
+                keyAlias System.getenv("CM_KEY_ALIAS")
+                keyPassword System.getenv("CM_KEY_PASSWORD")
+            }
+        }
+        debug {
+            storeFile rootProject.file('debug.keystore')
+        }
+    }
+
+    flavorDimensions "environment"
+    productFlavors {
+        register("production") {
+            dimension "environment"
+            manifestPlaceholders.deepLinkHost = 'dor-starter.web.app'
+        }
+        register("dev") {
+            dimension "environment"
+            applicationIdSuffix = ".dev"
+            manifestPlaceholders.deepLinkHost = 'dor-starter.web.app'
+        }
+        register("staging") {
+            dimension "environment"
+            applicationIdSuffix = ".staging"
+            manifestPlaceholders.deepLinkHost = 'dor-starter.web.app'
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android.txt')
+        }
+        debug {
+            signingConfig signingConfigs.debug
+        }
+    }
+}
+
+dependencies {
+  coreLibraryDesugaring "com.android.tools:desugar_jdk_libs:2.1.5"
+  implementation "androidx.appcompat:appcompat:1.6.1"
+}
+
+flutter {
+    source '../..'
+}

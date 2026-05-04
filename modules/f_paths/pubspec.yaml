@@ -1,0 +1,50 @@
+name: f_paths
+description: Add module description here.
+publish_to: none
+
+version: 0.0.1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: 3.35.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  injectable: 2.5.0
+  bloc_presentation: 1.1.1
+  formz: 0.8.0
+  flutter_bloc: 9.1.1
+  flutter_hooks: 0.20.5
+  hooked_bloc: 1.6.0
+
+  # modules
+  core:
+    path: ../core
+  design_system:
+    path: ../design_system
+  d_firebase_analytics:
+    path: ../d_firebase_analytics
+  d_paths:
+    path: ../d_paths
+  d_payments:
+    path: ../d_payments
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  injectable_generator: 2.7.0
+  build_runner: 2.4.15
+
+flutter_intl:
+  enabled: true
+  class_name: FPathsStrings
+  main_locale: en
+
+flutter:
+  uses-material-design: true
+  module:
+    androidX: true
+    androidPackage: pl.droidsonroids.evolusea.f_paths
+    iosBundleIdentifier: pl.droidsonroids.evolusea.f_paths
+

@@ -1,0 +1,50 @@
+{
+  // Use IntelliSense to learn about possible attributes.
+  // Hover to view descriptions of existing attributes.
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch Dev",
+      "request": "launch",
+      "type": "dart",
+      "program": "modules/app/lib/main.dart",
+      "cwd": "modules/app",
+      "args": [
+        "--flavor",
+        "dev",
+        "--dart-define-from-file=../core/config/envs_dev.json",
+        "--target",
+        "lib/main.dart"
+      ]
+    },
+    {
+      "name": "Launch Staging",
+      "request": "launch",
+      "type": "dart",
+      "program": "modules/app/lib/main.dart",
+      "cwd": "modules/app",
+      "args": [
+        "--flavor",
+        "staging",
+        "--dart-define-from-file=../core/config/envs_staging.json",
+        "--target",
+        "lib/main.dart"
+      ]
+    },
+    {
+      "name": "Launch Production",
+      "request": "launch",
+      "type": "dart",
+      "program": "modules/app/lib/main.dart",
+      "cwd": "modules/app",
+      "args": [
+        "--flavor",
+        "production",
+        "--dart-define-from-file=../core/config/envs_prod.json",
+        "--target",
+        "lib/main.dart"
+      ]
+    }
+  ]
+}

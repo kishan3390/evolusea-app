@@ -1,0 +1,21 @@
+{
+  "cSpell.words": [
+    "Buildable",
+    "Dimens",
+    "fimber",
+    "libexec",
+    "Roids",
+    "tolower",
+    "toupper"
+  ],
+  "dart.lineLength": 120,
+  "dart.flutterSdkPath": ".fvm/versions/3.32.0",
+  "arb-editor.suppressedWarnings": [
+    "metadata_for_missing_key",
+    "missing_metadata_for_key",
+    "invalid_placeholder",
+    "placeholder_without_metadata",
+    "missing_placeholder_with_metadata",
+    "missing_messages_from_template",
+  ],
+}

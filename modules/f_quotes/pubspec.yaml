@@ -1,0 +1,48 @@
+name: f_quotes
+description: Add module description here.
+publish_to: none
+
+version: 0.0.1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: 3.35.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  injectable: 2.5.0
+  flutter_svg: 2.2.0
+  provider: 6.1.5+1
+  flutter_hooks: 0.20.5
+  hooked_bloc: 1.6.0
+  bloc_presentation: 1.1.1
+  mockito: 5.4.6
+  bloc_test: 10.0.0
+  go_router: 15.1.2
+
+  # modules
+  core:
+    path: ../core
+  d_quotes:
+    path: ../d_quotes
+  design_system:
+    path: ../design_system
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  injectable_generator: 2.7.0
+  build_runner: 2.4.15
+
+flutter_intl:
+  enabled: true
+  class_name: FQuotesStrings
+  main_locale: en
+
+flutter:
+  uses-material-design: true
+  module:
+    androidX: true
+    androidPackage: pl.droidsonroids.evolusea.f_quotes
+    iosBundleIdentifier: pl.droidsonroids.evolusea.f_quotes

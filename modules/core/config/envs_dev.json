@@ -1,0 +1,8 @@
+{
+  "ENVIRONMENT": "dev",
+  "BASE_API_URL": "https://evolusea-backend-development-api.evolusea.com",
+  "ALLOWED_DOMAINS": "https://www.development.evolusea.com|https://development.evolusea.com|https://www.development.evolusea.com|https://development.evolusea.com|https://www.development.evolusea.com|https://development.evolusea.com",
+  "PURCHASES_ANDROID_API_KEY": "goog_UxcSjUGjFZBNyAsuTLVmwgIVSOd",
+  "PURCHASES_IOS_API_KEY": "appl_vcEbsIyYtDxsqlWDkROIxHQGzGZ",
+  "PURCHASES_TEST_STORE_API_KEY": "test_VNecSxaJnmrXRYathgtGkLMNZGd"
+}

@@ -1,0 +1,60 @@
+name: f_onboarding
+description: Add module description here.
+publish_to: none
+
+version: 0.0.1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: 3.35.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  injectable: 2.5.0
+  dor_gen:
+    git:
+      url: "https://github.com/DroidsOnRoids/dor-gen-flutter.git"
+      ref: 3a59865
+  flutter_svg: 2.2.0
+
+  # modules
+  core:
+    path: ../core
+  d_firebase_analytics:
+    path: ../d_firebase_analytics
+  design_system:
+    path: ../design_system
+  d_user:
+    path: ../d_user
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  injectable_generator: 2.7.0
+  build_runner: 2.4.15
+  flutter_gen_runner: 5.10.0
+
+
+flutter_intl:
+  enabled: true
+  class_name: FOnboardingStrings
+  main_locale: en
+
+flutter:
+  uses-material-design: true
+  module:
+    androidX: true
+    androidPackage: pl.droidsonroids.evolusea.f_onboarding
+    iosBundleIdentifier: pl.droidsonroids.evolusea.f_onboarding
+
+  assets:
+    - assets/images/svg/
+
+flutter_gen:
+  output: lib/generated/
+  assets:
+    outputs:
+      package_parameter_enabled: true
+

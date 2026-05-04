@@ -1,0 +1,8 @@
+{
+  "@@locale": "id",
+  "force_update_page_title": "Pembaruan diperlukan",
+  "force_update_page_description": "Pembaruan ini menjaga data Anda aman dan aplikasi berjalan lancar.",
+  "force_update_page_button": "Perbarui sekarang",
+  "maintenance_mode_page_title": "Pemeliharaan Sedang Berlangsung",
+  "maintenance_mode_page_description": "Kami sedang berupaya meningkatkan aplikasi untuk memberikan Anda pengalaman terbaik. Kami akan segera kembali!"
+}

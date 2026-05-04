@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CLIENT_ID</key>
+	<string>279020207973-69v4c5vu66bh33ruedhron0b76qp9if6.apps.googleusercontent.com</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>com.googleusercontent.apps.279020207973-69v4c5vu66bh33ruedhron0b76qp9if6</string>
+	<key>ANDROID_CLIENT_ID</key>
+	<string>279020207973-2joucukldb753d2h4krld92te2905grc.apps.googleusercontent.com</string>
+	<key>API_KEY</key>
+	<string>AIzaSyA8k-8FgiHAAvT68hyWsuHrkcdjD07H5AM</string>
+	<key>GCM_SENDER_ID</key>
+	<string>279020207973</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.evolusea</string>
+	<key>PROJECT_ID</key>
+	<string>evolusea</string>
+	<key>STORAGE_BUCKET</key>
+	<string>evolusea.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:279020207973:ios:b7e2969746f09a68d9ab8c</string>
+</dict>
+</plist>

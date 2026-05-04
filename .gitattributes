@@ -1,0 +1,6 @@
+*.mocks.dart linguist-generated=true
+*.g.dart linguist-generated=true
+**/generated/** linguist-generated=true
+**/lib/injectable/injectable.config.dart linguist-generated=true
+**/ios/ephemeral/** linguist-generated=true
+**/lib/dependency_injection/dependency_injection.module.dart linguist-generated=true

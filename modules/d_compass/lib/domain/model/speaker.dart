@@ -1,0 +1,3 @@
+enum Speaker {
+  user, system
+}

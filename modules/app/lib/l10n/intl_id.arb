@@ -1,0 +1,21 @@
+{
+  "@@locale": "id",
+  "generic_error_page_message": "Terjadi kesalahan…",
+  "generic_error_page_internet_connection_message": "Tidak ada koneksi internet",
+  "generic_error_page_internet_connection_subtitle": "Harap periksa jaringan Anda dan coba lagi.",
+  "generic_error_page_refresh_button_label": "Coba lagi",
+  "generic_error_page_contact_prompt": "Tidak dapat menyelesaikan masalah?",
+  "generic_error_page_contact_button_label": "Hubungi kami",
+  "generic_error_page_log_out_button_label": "Keluar",
+  "generic_error_page_log_out_dialog_title": "Keluar",
+  "generic_error_page_log_out_dialog_message": "Apakah Anda yakin ingin keluar dari akun Anda saat ini?",
+  "generic_error_page_log_out_dialog_cancel_button_label": "Batal",
+  "generic_error_page_log_out_dialog_confirm_button_label": "Ya, keluar",
+  "bottom_navigation_bar_home_label": "Rumah",
+  "bottom_navigation_bar_journal_label": "Jurnal",
+  "bottom_navigation_bar_account_label": "Akun",
+  "journal_page_notes_tab_label": "Catatan",
+  "journal_page_paths_tab_label": "Jalur",
+  "journal_page_title": "Jurnal",
+  "bottom_navigation_bar_boards_label": "Papan"
+}

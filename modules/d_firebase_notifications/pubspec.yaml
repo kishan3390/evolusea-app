@@ -1,0 +1,47 @@
+name: d_firebase_notifications
+description: DOR Flutter Starter Firebase notifications module.
+publish_to: none
+
+version: 0.0.1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: 3.35.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  injectable: 2.5.0
+  dio: 5.9.0
+  retrofit: 4.4.2
+  json_annotation: 4.9.0
+  firebase_messaging: 15.2.7
+  flutter_local_notifications: 19.2.1
+  fimber_io: 0.7.0
+  firebase_core: 3.14.0
+  firebase_crashlytics: 4.3.6
+  equatable: 2.0.7
+
+  # modules
+  core:
+    path: ../core
+  d_firebase_authentication:
+    path: ../d_firebase_authentication
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  bloc_test: 10.0.0
+  injectable_generator: 2.7.0
+  build_runner: 2.4.15
+  mockito: 5.4.6
+  retrofit_generator: 9.2.0
+  json_serializable: 6.9.5
+
+flutter:
+  uses-material-design: true
+  module:
+    androidX: true
+    androidPackage: pl.droidsonroids.evolusea.d_firebase_notifications
+    iosBundleIdentifier: pl.droidsonroids.evolusea.d_firebase_notifications
+

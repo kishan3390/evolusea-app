@@ -1,0 +1,56 @@
+name: f_vision_boards
+description: Add module description here.
+publish_to: none
+
+version: 0.0.1
+
+environment:
+  sdk: ">=3.8.0 <4.0.0"
+  flutter: 3.35.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  injectable: 2.5.0
+  flutter_svg: 2.2.0
+  flutter_hooks: 0.20.5
+  hooked_bloc: 1.6.0
+  bloc_presentation: 1.1.1
+  flutter_bloc: 9.1.1
+
+  # modules
+  core:
+    path: ../core
+  design_system:
+    path: ../design_system
+  d_vision_boards:
+    path: ../d_vision_boards
+  d_firebase_analytics:
+    path: ../d_firebase_analytics
+  d_payments:
+    path: ../d_payments
+  d_paths:
+    path: ../d_paths
+  d_notes:
+    path: ../d_notes
+  d_wisdom_stories:
+    path: ../d_wisdom_stories
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  injectable_generator: 2.7.0
+  build_runner: 2.4.15
+
+flutter_intl:
+  enabled: true
+  class_name: FVisionBoardsStrings
+  main_locale: en
+
+flutter:
+  uses-material-design: true
+  module:
+    androidX: true
+    androidPackage: pl.droidsonroids.evolusea.f_vision_boards
+    iosBundleIdentifier: pl.droidsonroids.evolusea.f_vision_boards
+

@@ -1,0 +1,21 @@
+{
+  "@@locale": "en",
+  "generic_error_page_message": "Something went wrong…",
+  "generic_error_page_internet_connection_message": "No internet connection",
+  "generic_error_page_internet_connection_subtitle": "Please check your network and try again.",
+  "generic_error_page_refresh_button_label": "Try again",
+  "generic_error_page_contact_prompt": "Unable to resolve the issue?",
+  "generic_error_page_contact_button_label": "Contact us",
+  "generic_error_page_log_out_button_label": "Log out",
+  "generic_error_page_log_out_dialog_title": "Log out",
+  "generic_error_page_log_out_dialog_message": "Are you sure you want to log out from your current account?",
+  "generic_error_page_log_out_dialog_cancel_button_label": "Cancel",
+  "generic_error_page_log_out_dialog_confirm_button_label": "Yes, log out",
+  "bottom_navigation_bar_home_label": "Home",
+  "bottom_navigation_bar_journal_label": "Journal",
+  "bottom_navigation_bar_account_label": "Account",
+  "journal_page_notes_tab_label": "Notes",
+  "journal_page_paths_tab_label": "Paths",
+  "journal_page_title": "Journal",
+  "bottom_navigation_bar_boards_label": "Boards"
+}

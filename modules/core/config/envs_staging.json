@@ -1,0 +1,9 @@
+{
+  "ENVIRONMENT": "staging",
+  "BASE_API_URL": "https://evolusea-backend-staging-api.evolusea.com",
+  "ALLOWED_DOMAINS": "https://www.development.evolusea.com|https://development.evolusea.com|https://www.development.evolusea.com|https://development.evolusea.com|https://www.development.evolusea.com|https://development.evolusea.com",
+  "FEATURE_FLAGS": "{\"socialSignIn\": true}",
+  "PURCHASES_ANDROID_API_KEY": "goog_HLCFpPHgERoOgbxbncqpnbbCTDi",
+  "PURCHASES_IOS_API_KEY": "appl_emUpVRUhvTkyTvBuqEnXOUTTLBo",
+  "PURCHASES_TEST_STORE_API_KEY": "test_fyCLYbODtDOHgLNWmCUWkAgsmOY"
+}

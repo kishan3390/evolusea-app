@@ -1,0 +1,19 @@
+{
+  "@@locale": "id",
+  "home_appbar_view_all_quotes_button": "Lihat semua",
+  "home_appbar_share_quote_button": "Bagikan kutipan",
+  "home_quote_fallback_one": "Perasaan datang dan pergi - nilaimu tetap ada.",
+  "home_quote_fallback_two": "Sebutkan perasaannya, biarkan ia berlalu seperti gelombang.",
+  "home_quote_fallback_three": "Jaga dirimu - yang lain akan menangkap ritmenya.",
+  "home_quote_fallback_four": "Tidak ada yang mendesak tentang menjadi manusia.",
+  "home_quote_fallback_five": "Anda yang sekarang sudah cukup untuk langkah hari ini.",
+  "home_failed_to_share_snackbar": "Gagal membagikan kutipan. Silakan coba lagi nanti.",
+  "home_notes_widget_header": "Bagaimana kabarmu hari ini",
+  "home_notes_widget_empty_header": "Beri tahu kami apa yang ada di pikiran Anda",
+  "home_notes_widget_empty_body": "Anda belum membagikan apa yang ada di pikiran Anda hari ini. Tulis entri jurnal baru untuk mendukung perjalanan Anda menuju diri Anda yang lebih baik.",
+  "home_paths_widget_header": "Jalur hari ini",
+  "home_paths_widget_empty_header": "Tidak ada jalur untuk hari ini",
+  "home_paths_widget_empty_body": "Anda tidak memiliki acara yang direncanakan untuk hari ini. Pilih Jalur yang sesuai dengan Anda dan biarkan itu menjadi bagian dari perjalanan papan Anda",
+  "home_wisdom_stories_widget_header": "Temukan cerita Kebijaksanaan",
+  "home_wisdom_stories_widget_view_all_button": "Lihat semua cerita"
+}

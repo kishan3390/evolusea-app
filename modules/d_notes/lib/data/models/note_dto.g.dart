@@ -1,0 +1,27 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+
+part of 'note_dto.dart';
+
+// **************************************************************************
+// JsonSerializableGenerator
+// **************************************************************************
+
+NoteDto _$NoteDtoFromJson(Map<String, dynamic> json) => NoteDto(
+  id: json['id'] as String,
+  title: json['title'] as String,
+  description: json['description'] as String?,
+  mood: json['mood'] as String,
+  anonymousSharingEnabled: json['anonymousSharingEnabled'] as bool,
+  createdAt: DateTime.parse(json['createdAt'] as String),
+  updatedAt: DateTime.parse(json['updatedAt'] as String),
+);
+
+Map<String, dynamic> _$NoteDtoToJson(NoteDto instance) => <String, dynamic>{
+  'id': instance.id,
+  'title': instance.title,
+  'description': instance.description,
+  'mood': instance.mood,
+  'anonymousSharingEnabled': instance.anonymousSharingEnabled,
+  'createdAt': instance.createdAt.toIso8601String(),
+  'updatedAt': instance.updatedAt.toIso8601String(),
+};
